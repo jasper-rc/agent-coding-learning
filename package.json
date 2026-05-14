@@ -1,0 +1,29 @@
+{
+  "name": "agent-coding-learning",
+  "version": "1.0.0",
+  "description": "AI-driven code learning assistant with multi-agent collaboration and long-chain reasoning",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "run": "node run.js",
+    "demo": "node examples/demo.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "coding",
+    "learning",
+    "multi-agent",
+    "llm"
+  ],
+  "author": "AI Developer",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
